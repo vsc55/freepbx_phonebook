@@ -5,188 +5,261 @@
 # FreePBX language template for phonebook
 # Copyright (C) 2008-2022 Sangoma Technologies, Inc.
 #
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-05-23 10:00+0000\n"
+"POT-Creation-Date: 2025-12-21 00:21+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: i18n\n"
+"X-Poedit-SearchPathExcluded-1: .git\n"
 
-#: page.phonebook.php:32
-msgid "Actions"
+#: Phonebook.class.php:104
+#, php-format
+msgid "Page Not Found (%s)!!!!"
 msgstr ""
 
-#: page.phonebook.php:21
-msgid "Add Phonebook Entry"
-msgstr ""
-
-#: page.phonebook.php:42
-msgid "Add or replace entry"
-msgstr ""
-
-#: phonebook.i18n.php:6
-msgid "Admin"
-msgstr ""
-
-#: assets/js/phonebook.js:63
-msgid "Are you sure you want to delete all existing phonebook entries?"
-msgstr ""
-
-#: phonebook.i18n.php:10
-msgid "Asterisk Phonebook"
-msgstr ""
-
-#: page.phonebook.php:185
-msgid "Browse"
-msgstr ""
-
-#: Phonebook.class.php:105
+#: Phonebook.class.php:118
 msgid "Delete"
 msgstr ""
 
-#: assets/js/phonebook.js:29
-msgid "Duplicate speeddial number"
+#: Phonebook.class.php:123
+msgid "Reset"
 msgstr ""
 
-#: page.phonebook.php:22
-msgid "Empty Phonebook"
+#: Phonebook.class.php:128
+msgid "Submit"
 msgstr ""
 
-#: page.phonebook.php:117
-msgid ""
-"Enter a speed dial code<br/>Speeddial module is required to use speeddial "
-"codes "
+#: Phonebook.class.php:185
+msgid "Failed to add phonebook entry."
 msgstr ""
 
-#: page.phonebook.php:69
-msgid "Enter the name"
+#: Phonebook.class.php:189 Phonebook.class.php:226 Phonebook.class.php:272
+msgid "Number cannot be empty."
 msgstr ""
 
-#: page.phonebook.php:93
-msgid ""
-"Enter the number (For CallerID lookup to work it should match the CallerID "
-"received from network)"
+#: Phonebook.class.php:193 Phonebook.class.php:234
+msgid "Name cannot be empty."
 msgstr ""
 
-#: page.phonebook.php:23
-msgid "Export Phonebook"
+#: Phonebook.class.php:197 Phonebook.class.php:242
+msgid "Speeddial cannot be empty unless 'Generate Speeddial' is selected."
 msgstr ""
 
-#: page.phonebook.php:180
-msgid "File"
+#: Phonebook.class.php:205
+msgid "Phonebook entry added successfully."
 msgstr ""
 
-#: page.phonebook.php:120
-msgid ""
-"If you use an exsiting Speed Dial,then it will be removed from the used one."
+#: Phonebook.class.php:221
+msgid "Failed to edit phonebook entry."
 msgstr ""
 
-#: page.phonebook.php:24
-msgid "Import Phonebook"
+#: Phonebook.class.php:230
+msgid "Original number cannot be empty."
 msgstr ""
 
-#: page.phonebook.php:195
-msgid ""
-"Import a CSV File formatted as follows:<br/>Name;Number;Speeddial<br />  "
-"fields separated by ';' <br /><br /> Example:<br/>John Doe;12345678;123"
+#: Phonebook.class.php:238
+msgid "Original speeddial cannot be empty."
 msgstr ""
 
-#: page.phonebook.php:165
-msgid "Import from CSV"
+#: Phonebook.class.php:249
+msgid "Failed to delete original phonebook entry."
 msgstr ""
 
-#: page.phonebook.php:30
-#: page.phonebook.php:57
-msgid "Name"
+#: Phonebook.class.php:256
+msgid "Phonebook entry edited successfully."
 msgstr ""
 
-#: page.phonebook.php:139
-msgid "No"
+#: Phonebook.class.php:268
+msgid "Failed to delete phonebook entry."
 msgstr ""
 
-#: assets/js/phonebook.js:71
-msgid ""
-"No Phonebook csv file selected.. Please select proper csv file to proceed "
-"further"
+#: Phonebook.class.php:280
+msgid "Phonebook entry deleted successfully."
 msgstr ""
 
-#: assets/js/phonebook.js:77
-msgid "No phonebook record to export.."
+#: Phonebook.class.php:291
+msgid "Phonebook emptied successfully."
 msgstr ""
 
-#: page.phonebook.php:29
-#: page.phonebook.php:81
-msgid "Number"
+#: Phonebook.class.php:298
+msgid "Failed to empty phonebook."
 msgstr ""
 
-#: page.phonebook.php:11
-#: phonebook.i18n.php:4
-msgid "Phonebook"
+#: Phonebook.class.php:315
+msgid "Command not found!"
 msgstr ""
 
-#: assets/js/phonebook.js:5
-msgid "Please enter a valid Name"
+#: Phonebook.class.php:588
+msgid "No file uploaded"
 msgstr ""
 
-#: assets/js/phonebook.js:2
+#: Phonebook.class.php:593
+#, php-format
+msgid "Upload error - %s"
+msgstr ""
+
+#: Phonebook.class.php:598
+msgid "Invalid upload"
+msgstr ""
+
+#: Phonebook.class.php:604
+msgid "File too large (max 1MB)"
+msgstr ""
+
+#: assets/js/phonebook.js:46
 msgid "Please enter a valid Number"
 msgstr ""
 
-#: assets/js/phonebook.js:3
+#: assets/js/phonebook.js:47
 msgid ""
 "Please enter a valid Speeddial code or leave it empty when Set Speed Dial=No "
 msgstr ""
 
-#: phonebook.i18n.php:8
-msgid ""
-"Provides a phonebook which can be used as base for Caller ID Lookup and "
-"Speed Dial"
+#: assets/js/phonebook.js:50
+msgid "Please enter a valid Name"
 msgstr ""
 
-#: Phonebook.class.php:110
-msgid "Reset"
+#: assets/js/phonebook.js:84
+msgid "Duplicate speeddial number"
 msgstr ""
 
-#: page.phonebook.php:147
-msgid "Select Yes to have a speed dial created automatically for this number"
+#: assets/js/phonebook.js:122
+#, javascript-format
+msgid "Are you sure you want to delete %s (speed dial %s)?"
 msgstr ""
 
-#: page.phonebook.php:132
-msgid "Set Speed Dial"
+#: assets/js/phonebook.js:123 assets/js/phonebook.js:150
+msgid "YES"
 msgstr ""
 
-#: page.phonebook.php:105
-msgid "Speed Dial Code"
+#: assets/js/phonebook.js:124 assets/js/phonebook.js:151
+msgid "NO"
 msgstr ""
 
-#: page.phonebook.php:31
-msgid "Speeddial"
+#: assets/js/phonebook.js:149
+msgid "Are you sure you want to delete all existing phonebook entries?"
 msgstr ""
 
-#: Phonebook.class.php:115
-msgid "Submit"
+#: views/page.main.php:8
+msgid "Phonebook"
 msgstr ""
 
-#: page.phonebook.php:152
-msgid "Submit Changes"
-msgstr ""
-
-#: page.phonebook.php:201
-msgid "Upload"
-msgstr ""
-
-#: page.phonebook.php:13
+#: views/page.main.php:10
 msgid ""
 "Use this module to create system wide speed dial numbers that can be dialed "
 "from any phone."
 msgstr ""
 
-#: page.phonebook.php:137
+#: views/page.main.php:19
+msgid "Add Phonebook Entry"
+msgstr ""
+
+#: views/page.main.php:22
+msgid "Empty Phonebook"
+msgstr ""
+
+#: views/page.main.php:25
+msgid "Export Phonebook"
+msgstr ""
+
+#: views/page.main.php:28
+msgid "Import Phonebook"
+msgstr ""
+
+#: views/page.main.php:45 views/viewe.modal.addedit.php:46
+msgid "Number"
+msgstr ""
+
+#: views/page.main.php:46 views/viewe.modal.addedit.php:22
+msgid "Name"
+msgstr ""
+
+#: views/page.main.php:47
+msgid "Speeddial"
+msgstr ""
+
+#: views/page.main.php:48
+msgid "Actions"
+msgstr ""
+
+#: views/viewe.modal.addedit.php:7
+msgid "Add or replace entry"
+msgstr ""
+
+#: views/viewe.modal.addedit.php:34
+msgid "Enter the name"
+msgstr ""
+
+#: views/viewe.modal.addedit.php:58
+msgid ""
+"Enter the number (For CallerID lookup to work it should match the CallerID "
+"received from network)"
+msgstr ""
+
+#: views/viewe.modal.addedit.php:70
+msgid "Speed Dial Code"
+msgstr ""
+
+#: views/viewe.modal.addedit.php:82
+msgid ""
+"Enter a speed dial code<br/>Speeddial module is required to use speeddial "
+"codes "
+msgstr ""
+
+#: views/viewe.modal.addedit.php:85
+msgid ""
+"If you use an existing Speed Dial,then it will be removed from the used one."
+msgstr ""
+
+#: views/viewe.modal.addedit.php:97
+msgid "Set Speed Dial"
+msgstr ""
+
+#: views/viewe.modal.addedit.php:102
 msgid "Yes"
+msgstr ""
+
+#: views/viewe.modal.addedit.php:104
+msgid "No"
+msgstr ""
+
+#: views/viewe.modal.addedit.php:112
+msgid "Select Yes to have a speed dial created automatically for this number"
+msgstr ""
+
+#: views/viewe.modal.addedit.php:117
+msgid "Submit Changes"
+msgstr ""
+
+#: views/viewe.modal.import.php:7
+msgid "Import from CSV"
+msgstr ""
+
+#: views/viewe.modal.import.php:22
+msgid "File"
+msgstr ""
+
+#: views/viewe.modal.import.php:27
+msgid "Browse"
+msgstr ""
+
+#: views/viewe.modal.import.php:37
+msgid ""
+"Import a CSV File formatted as follows:<br/>Name;Number;Speeddial<br />  "
+"fields separated by ';' <br /><br /> Example:<br/>John Doe;12345678;123"
+msgstr ""
+
+#: views/viewe.modal.import.php:43
+msgid "Upload"
 msgstr ""
