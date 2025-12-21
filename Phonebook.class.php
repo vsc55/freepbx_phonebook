@@ -61,8 +61,8 @@ class Phonebook implements BMO
 	{
 		// ** Allow remote consultation with Postman **
 		// ********************************************
-		$setting['authenticate'] = false;
-		$setting['allowremote'] = true;
+		// $setting['authenticate'] = false;
+		// $setting['allowremote'] = true;
 		// ********************************************
 		$allow_commands = array(
 			'getGrid',
